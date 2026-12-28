@@ -216,6 +216,7 @@ nuevo('ficha','📊','Mi ficha','<h1 class="h1">Ficha técnica de progreso</h1><
 const go0=go;go=p=>{go0(p);if(p==='ficha')$('fc').innerHTML=modules.map(m=>`<div class="card"><b>${m.icon} ${m.title}</b><div class="progress"><span style="width:${moduleProgress(m)}%"></span></div>${moduleProgress(m)}% de ${m.lessons.length} lecciones</div>`).join('')};
 renderModules();renderLabs();renderCommands();updateStats();startQuiz();
 </script>
+<script src="app-v2.js?v=2"></script>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body>
 </html>
